@@ -15,3 +15,5 @@ Java version: 17.0.21.0.3, vendor: Ubuntu, runtime: /usr/lib/jvm/java-17-openjdk
 Default locale: en_US, platform encoding: UTF-8
 OS name: "linux", version: "7.0.0-43-generic", arch: "amd64", family: "unix"
 ```
+
+![PIT final report](screenshots/pit-final.png)
